@@ -1,0 +1,39 @@
+Task Description
+
+Create a simple React app with 2 screens:
+
+1️⃣ Artist View (Opportunity Listing)
+Show a list of opportunities (hardcoded JSON is fine)
+Example:
+[
+  { id: 1, title: "Music Festival 2026", category: "Singer" },
+  { id: 2, title: "Art Exhibition", category: "Painter" }
+]
+
+Requirements:
+Display all opportunities in cards
+Each card should have:
+Title
+Category
+"Apply" button
+👉 On clicking Apply:
+Ask for artist name (input field or prompt)
+Save application in state
+
+
+2️⃣ Admin View (Applicants List)
+Show list of all applications
+Requirements:
+Display:
+Artist Name
+Opportunity Title
+Add a simple filter:
+Filter by category (dropdown)
+
+
+⚙️ Technical Requirements
+Use React (functional components + hooks)
+State management using useState (no Redux needed)
+Clean component structure (important)
+Basic styling (CSS / Tailwind optional)
+No backend needed
